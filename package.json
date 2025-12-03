@@ -2,17 +2,6 @@
   "name": "@yevlakhov/mysql-mcp",
   "version": "1.0.0",
   "description": "MCP server for MySQL/MariaDB database queries",
-  "main": "dist/index.js",
-  "bin": {
-    "mysql-mcp": "dist/index.js"
-  },
-  "type": "module",
-  "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.js",
-    "dev": "tsx src/index.ts",
-    "prepublishOnly": "npm run build"
-  },
   "keywords": [
     "mcp",
     "mysql",
@@ -22,8 +11,31 @@
     "llm",
     "cursor"
   ],
-  "author": "yevlakhov",
+  "homepage": "https://github.com/yevlakhov/mysql-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/yevlakhov/mysql-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yevlakhov/mysql-mcp.git"
+  },
   "license": "MIT",
+  "author": "yevlakhov",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "mysql-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
     "mysql2": "^3.11.0"
@@ -35,9 +47,5 @@
   },
   "engines": {
     "node": ">=18.0.0"
-  },
-  "files": [
-    "dist"
-  ]
+  }
 }
-
